@@ -1,6 +1,6 @@
 module github.com/teslashibe/loopnet-go
 
-go 1.26.0
+go 1.26.11
 
 require (
 	github.com/bogdanfinn/fhttp v0.6.8
